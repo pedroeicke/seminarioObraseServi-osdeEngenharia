@@ -56,8 +56,7 @@ export default function ImpFooter() {
                 <Phone className="w-4 h-4 text-lime-400" />
               </div>
               <div>
-                <p className="text-white text-base font-bold">(31) 2531-1750</p>
-                <p className="text-white/30 text-sm">(31) 2531-1776</p>
+                <p className="text-white text-base font-bold">(31) 2531-1776</p>
               </div>
             </div>
 
