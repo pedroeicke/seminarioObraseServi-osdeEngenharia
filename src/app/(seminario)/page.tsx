@@ -1,0 +1,39 @@
+import GsapVisibilityFix from '@/components/improbidade/GsapVisibilityFix';
+import ImpHeader from '@/components/improbidade/ImpHeader';
+import ImpHero from '@/components/improbidade/ImpHero';
+import ImpAbout from '@/components/improbidade/ImpAbout';
+import ImpPublicoAlvo from '@/components/improbidade/ImpPublicoAlvo';
+import ImpDiferenciais from '@/components/improbidade/ImpDiferenciais';
+import ImpProgram from '@/components/improbidade/ImpProgram';
+import ImpSpeakers from '@/components/improbidade/ImpSpeakers';
+import ImpFolderForm from '@/components/improbidade/ImpFolderForm';
+import ImpLocation from '@/components/improbidade/ImpLocation';
+import ImpTestimonials from '@/components/improbidade/ImpTestimonials';
+import ImpInstitutions from '@/components/improbidade/ImpInstitutions';
+import ImpGallery from '@/components/improbidade/ImpGallery';
+import ImpKit from '@/components/improbidade/ImpKit';
+import ImpInvestment from '@/components/improbidade/ImpInvestment';
+import ImpFooter from '@/components/improbidade/ImpFooter';
+
+export default function Home() {
+  return (
+    <main className="improbidade-page overflow-x-hidden" style={{ background: '#050505' }}>
+      <GsapVisibilityFix />
+      <ImpHeader />
+      <ImpHero />
+      <ImpAbout />
+      <ImpPublicoAlvo />
+      <ImpDiferenciais />
+      <ImpProgram />
+      <ImpSpeakers />
+      <ImpFolderForm />
+      <ImpLocation />
+      <ImpTestimonials />
+      <ImpInstitutions />
+      <ImpGallery />
+      <ImpKit />
+      <ImpInvestment />
+      <ImpFooter />
+    </main>
+  );
+}
