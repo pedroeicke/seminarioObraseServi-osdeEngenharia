@@ -31,17 +31,11 @@ const onlineBenefits = [
   'Certificado de conclusão digital',
 ];
 
-const whatsappInscricaoPresencial =
-  'https://api.whatsapp.com/send?phone=5531999271528&text=' +
-  encodeURIComponent(
-    'Olá! Quero me inscrever na modalidade PRESENCIAL do 2º Seminário de Obras e Serviços de Engenharia (Belo Horizonte, 13 e 14/08/2026).',
-  );
+const inscricaoPresencial =
+  'https://plenumbrasil.com.br/inscricao.aspx?id=NjhsaFhDTzBrRU00UStsbGY2UUljUT09';
 
-const whatsappInscricaoOnline =
-  'https://api.whatsapp.com/send?phone=5531999271528&text=' +
-  encodeURIComponent(
-    'Olá! Quero me inscrever na modalidade ONLINE — AO VIVO do 2º Seminário de Obras e Serviços de Engenharia (13 e 14/08/2026).',
-  );
+const inscricaoOnline =
+  'https://plenumbrasil.com.br/inscricao.aspx?id=NjhsaFhDTzBrRVBqVkl2L2hrQlQ0dz09';
 
 export default function ImpInvestment() {
   const [faqOpen, setFaqOpen] = useState<string | null>(null);
@@ -128,7 +122,7 @@ export default function ImpInvestment() {
                 </div>
 
                 <a
-                  href={whatsappInscricaoPresencial}
+                  href={inscricaoPresencial}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="block mt-auto"
@@ -171,7 +165,7 @@ export default function ImpInvestment() {
                 </div>
 
                 <a
-                  href={whatsappInscricaoOnline}
+                  href={inscricaoOnline}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="block mt-auto"
