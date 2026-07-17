@@ -21,8 +21,10 @@ import Script from 'next/script';
  *
  * Enquanto os IDs estiverem vazios, o widget simplesmente não aparece.
  */
-const TAWK_PROPERTY_ID = '695b9dda14578f197fc14d8e';
-const TAWK_WIDGET_ID = '1je6u17qe';
+// Property dedicada: "Seminário de Obras e Serviços de Engenharia BH"
+// (membros: Fernando Lemos e Kelly Carolina)
+const TAWK_PROPERTY_ID = '6a5a1991ebe9ff1d48854c92';
+const TAWK_WIDGET_ID = '1jtnv7nur';
 
 export default function TawkToChat() {
   if (!TAWK_PROPERTY_ID || !TAWK_WIDGET_ID) return null;
