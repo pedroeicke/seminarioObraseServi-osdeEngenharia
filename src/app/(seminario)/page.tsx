@@ -14,6 +14,7 @@ import ImpGallery from '@/components/improbidade/ImpGallery';
 import ImpKit from '@/components/improbidade/ImpKit';
 import ImpInvestment from '@/components/improbidade/ImpInvestment';
 import ImpFooter from '@/components/improbidade/ImpFooter';
+import TawkToChat from '@/components/improbidade/TawkToChat';
 
 export default function Home() {
   return (
@@ -34,6 +35,7 @@ export default function Home() {
       <ImpKit />
       <ImpInvestment />
       <ImpFooter />
+      <TawkToChat />
     </main>
   );
 }
